@@ -29,3 +29,21 @@
 ```
 
 ## CSS
+
+```css
+/* Comment */
+
+@import url('../what.css');
+
+body {
+  color: #ffffff;
+  background-color: rgba(255,255,255,1);
+  font-size: 12px;
+}
+
+@media screen and (min-width: 1200px) {
+  .main-content > .card:first-child {
+    height: 100vh;
+  }
+}
+```
